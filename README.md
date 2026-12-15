@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Akhil</h1>
-<h3 align="center">A passionate engineer from India</h3>
+<h3 align="center">A passionate data engineer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=akhil97&label=Profile%20views&color=0e75b6&style=flat" alt="akhil97" /> </p>
 
@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on [Revenue Forecasting](https://github.com/akhil97/Revenue-Forecast-for-media-company)
 
-- 🌱 I’m currently learning **Apache Cassandra, Apache Spark, DataBricks, SQL, LLMs**
+- 🌱 I’m currently learning **Apache Cassandra, Apache Spark, Databricks, SQL**
 
 - 👯 I’m looking to collaborate on [Geospatial Data Pipeline Processing](https://github.com/akhil97/Capstone-Group1)
 
